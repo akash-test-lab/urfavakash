@@ -1,36 +1,53 @@
-👋 Hey, I'm Akash!
+👋 Hi, I'm Akash!
 
-💻 Aspiring QA Engineer | Software Tester
+QA Engineer | Manual Testing | Automation Testing
 
-Welcome to my GitHub Profile! 🚀
+I'm a Computer Science graduate with hands-on experience in software testing, including web and mobile application testing.
 
-I'm a Computer Science graduate passionate about Software Testing and Quality Assurance. I enjoy exploring applications, identifying bugs, and improving software quality.
+I enjoy identifying bugs, improving software quality, and ensuring a better user experience.
 
-🧪 Skills & Technologies
+💼 Experience
+
+Junior Software Tester – Gym Stream
+
+- Manual testing of web applications.
+- Functional testing and bug reporting.
+- Test case creation and execution.
+
+QA Tester – Tiny Theory
+
+- Web and mobile application testing.
+- Functional and UI testing.
+- Bug identification and reporting.
+
+🛠️ Technical Skills
 
 - Manual Testing
-- Test Case Design & Execution
-- Bug Reporting
-- Regression Testing
-- SQL
-- API Testing
+- Automation Testing
 - Selenium with Java
 - Playwright
+- API Testing
+- SQL
+- Functional, Regression & Retesting
+
+🔧 Tools
+
+- Jira
+- Trello
+- Postman
+- Git & GitHub
+- Chrome DevTools
 
 📚 Currently Learning
 
-- Automation Testing
-- Advanced QA Practices
-- Real-world Testing Projects
+- Advanced Automation Testing
+- API Testing
+- Database Testing
 
-🎯 My Goal
+📫 Connect With Me
 
-To become a skilled QA Engineer and help build reliable, high-quality software.
-
-📫 Let's Connect
-
-- GitHub: You're already here! 😄
+- GitHub: "Your GitHub Profile" (https://github.com/)
 
 ---
 
-🐞 Breaking bugs, not hearts! 💻
+Breaking bugs, not hearts 🐞💻
