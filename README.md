@@ -1,16 +1,36 @@
-## Hi there 👋
+👋 Hey, I'm Akash!
 
-<!--
-**urfavakash/urfavakash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring QA Engineer | Software Tester
 
-Here are some ideas to get you started:
+Welcome to my GitHub Profile! 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science graduate passionate about Software Testing and Quality Assurance. I enjoy exploring applications, identifying bugs, and improving software quality.
+
+🧪 Skills & Technologies
+
+- Manual Testing
+- Test Case Design & Execution
+- Bug Reporting
+- Regression Testing
+- SQL
+- API Testing
+- Selenium with Java
+- Playwright
+
+📚 Currently Learning
+
+- Automation Testing
+- Advanced QA Practices
+- Real-world Testing Projects
+
+🎯 My Goal
+
+To become a skilled QA Engineer and help build reliable, high-quality software.
+
+📫 Let's Connect
+
+- GitHub: You're already here! 😄
+
+---
+
+🐞 Breaking bugs, not hearts! 💻
